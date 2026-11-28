@@ -5,7 +5,7 @@ using UnityEngine;
 using System.IO;
 using System.Reflection;
 
-[BepInPlugin("com.purplehaxttv.friendlyduck", "Friendly Duck", "2.1.0")]
+[BepInPlugin("com.purplehaxttv.friendlyduck", "Friendly Duck", "2.1.1")]
 public class FriendlyDuckPlugin : BaseUnityPlugin
 {
     public static ManualLogSource Logger;
