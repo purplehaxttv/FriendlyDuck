@@ -112,3 +112,17 @@ public class Patch_EnemyDuck_StateStun
         return false; // Prevent stun
     }
 }
+
+// The duck is a friend: carrying it, bumping it into things or dropping it does not hurt it,
+// and loot that touches it does not hurt it either. Weapons still do.
+[HarmonyPatch(typeof(EnemyHealth), "OnSpawn")]
+public class Patch_EnemyHealth_OnSpawn_Duck
+{
+    static void Postfix(EnemyHealth __instance)
+    {
+        Component parent = __instance.GetComponentInParent(typeof(EnemyParent));
+        if (parent == null || parent.GetComponentInChildren<EnemyDuck>(true) == null) return;
+        __instance.impactHurt = false;
+        __instance.objectHurt = false;
+    }
+}

@@ -7,6 +7,8 @@ This mod makes the duck in **R.E.P.O.** friendly! No more surprise attacks — j
 - **Left click (grab)** – Makes the duck do its signature **AnnoyingJump™**  
 - **Press `E` while holding** – The duck shows some *love* (you’ll know it when you see it 💖)
 
+- **Carry it anywhere** – Bumping the duck into things, dropping it or loot touching it no longer hurts it (weapons still do)
+
 > Note: The duck no longer hurts you, despawns, or gets stunned. It’s here for vibes.
 
 ## Installation
